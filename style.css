@@ -1,0 +1,448 @@
+/* ==================== RESET & BASE STYLES ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==================== HEADER & NAVIGATION ==================== */
+header {
+  background-color: #003f5e;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #003366;
+}
+
+/* ==================== CONTAINER ==================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ==================== SECTIONS ==================== */
+.section {
+  padding: 4rem 0;
+}
+.logo {
+  height: 100px;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #1a1a2e;
+}
+
+/* ==================== HOME SECTION ==================== */
+.home {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  text-align: center;
+  padding: 6rem 0;
+}
+
+.home .Welcome {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: white;
+}
+
+.home p {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+}
+
+/* ==================== VISION & MISSION SECTION ==================== */
+.vision-mission {
+  background-color: #f0f4f8;
+}
+
+.vision-mission-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.vision-box,
+.mission-box {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.vision-box h3,
+.mission-box h3 {
+  color: #1a1a2e;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  border-bottom: 3px solid #003366;
+  padding-bottom: 0.5rem;
+}
+
+.vision-box ul,
+.mission-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.vision-box li,
+.mission-box li {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.8;
+}
+
+.vision-box li:before,
+.mission-box li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #003366;
+  font-weight: bold;
+}
+
+/* ==================== CORE VALUES SECTION ==================== */
+.core-values {
+  background-color: white;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.value-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 51, 102, 0.3);
+}
+
+.value-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #003366;
+}
+
+.value-card p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+/* ==================== PRACTICE AREAS SECTION ==================== */
+.practice-tabs {
+  background-color: #f0f4f8;
+}
+
+.practice-tabs .intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.tabs-wrapper {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  min-height: 400px;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  border-right: 3px solid #003366;
+  gap: 0;
+  background-color: #f9f9f9;
+}
+
+.tab {
+  width: 100%;
+  padding: 1.2rem 1rem;
+  background-color: #f9f9f9;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #555;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  text-align: left;
+}
+
+.tab:hover {
+  background-color: #e8f0f7;
+  color:#003f5e;
+}
+
+.tab.active {
+  background-color: white;
+  color: #003f5e;
+  border-bottom: 3px solid #003f5e;
+}
+
+.tab-content {
+  padding: 2rem;
+}
+
+.content {
+  display: none;
+}
+
+.content.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.content p {
+  margin-bottom: 1.2rem;
+  line-height: 1.9;
+  color: #444;
+  font-size: 1rem;
+}
+
+.content p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==================== PROFESSIONALS SECTION ==================== */
+.professionals {
+  background-color: white;
+}
+
+.team {
+  background-color: white;
+  padding: 4rem 0;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.team-member {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 2rem;
+}
+
+.team-member:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 51, 102, 0.2);
+}
+
+.team-member h3 {
+  color: #1a1a2e;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.team-member .title {
+  color: #003366;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.team-member ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.team-member ul li {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.team-member ul li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #003366;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.team-member ul li:last-child {
+  margin-bottom: 0;
+}
+
+/* ==================== CONTACT SECTION ==================== */
+.contact {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  color: white;
+}
+
+.contact-info {
+    
+  padding: 2rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.contact-info strong {
+  color: gray;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+  background-color: #0f0f1e;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 1px solid #333;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .home .Welcome {
+    font-size: 2rem;
+  }
+
+  .vision-mission-content {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs-wrapper {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .tabs {
+    flex-direction: row;
+    width: 100%;
+    border-right: none;
+    border-bottom: 3px solid #003366;
+  }
+
+  .tab {
+    border-left: none;
+    border-bottom: 4px solid transparent;
+  }
+
+  .tab.active {
+    border-left: none;
+    border-bottom: 4px solid #003366;
+  }
+
+  .tab-content {
+    width: 100%;
+    padding: 2rem;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 2rem 0;
+  }
+
+  .section h2 {
+    font-size: 1.8rem;
+  }
+}
